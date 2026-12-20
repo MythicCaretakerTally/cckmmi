@@ -1,0 +1,29 @@
+{
+  "name": "retro-rebate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Uniswap v4 hook (Solidity, Foundry) that skims each swap into a per-epoch pot and pays it back to traders pro rata by volume once the epoch closes, with no Merkle root. Unaudited.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nirholas/retro-rebate.git"
+  },
+  "homepage": "https://retro-rebate.pages.dev",
+  "keywords": [
+    "uniswap",
+    "uniswap-v4",
+    "uniswap-hooks",
+    "defi",
+    "amm",
+    "solidity",
+    "foundry",
+    "volume-rebate",
+    "trading-rewards",
+    "epochs"
+  ],
+  "scripts": {
+    "build": "node web/build.mjs",
+    "contracts:build": "forge build",
+    "contracts:test": "forge test"
+  }
+}
